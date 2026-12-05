@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Swing Weight Explained Through a $5,000 Custom Club Build</title>
+    <meta name="description" content="A detailed explanation of golf-club swing weight using Tom Blair's custom Miura build: how the scale works, what C8 and D2 mean, what changes a reading, and how to build a coherent iron and wedge progression." />
+    <link rel="stylesheet" href="article-theme.css?v=20261003-10" />
+    <script src="article-theme.js?v=20261003-5" defer></script>
+    <style>
+      .visual { margin: 1.8rem 0 2.2rem; }
+      .visual img { display: block; width: 100%; height: auto; border: 1px solid var(--line); background: #fff; }
+      .visual figcaption { max-width: 62rem; margin: .7rem auto 0; color: var(--muted); font-size: .88rem; line-height: 1.55; text-align: center; }
+      .callout { margin: 1.5rem 0; padding: 1rem !important; border-left: 3px solid #111 !important; background: var(--surface) !important; }
+      .callout.warning { border-left-color: #8a6417 !important; }
+      .callout p:last-child { margin-bottom: 0; }
+      .number-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin: 1.5rem 0; border: 1px solid var(--line); background: var(--line); }
+      .number-strip > div { padding: 1rem; background: var(--paper); }
+      .number-strip span { display: block; color: var(--muted); font-size: .75rem; text-transform: uppercase; }
+      .number-strip strong { display: block; margin-top: .35rem; font-size: 1.02rem; font-weight: 600; }
+      .table-wrap { width: 100%; margin: 1.4rem 0 2rem; overflow-x: auto; border-top: 1px solid var(--line); -webkit-overflow-scrolling: touch; }
+      .data-table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: .86rem; }
+      .data-table th, .data-table td { padding: .78rem .62rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+      .data-table th { background: var(--surface); font-weight: 600; }
+      .data-table td:first-child { width: 10rem; font-weight: 600; }
+      .decision-list { counter-reset: step; margin: 1.5rem 0; padding: 0; list-style: none; }
+      .decision-list li { position: relative; margin: 0; padding: 1rem 0 1rem 3.2rem; border-top: 1px solid var(--line); }
+      .decision-list li::before { counter-increment: step; content: counter(step); position: absolute; top: .9rem; left: 0; display: grid; width: 2rem; height: 2rem; place-items: center; border: 1px solid #111; border-radius: 50%; font-size: .8rem; }
+      .decision-list li:last-child { border-bottom: 1px solid var(--line); }
+      .chapter-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 1.25rem 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+      .chapter-list li { border-bottom: 1px solid var(--line); }
+      .chapter-list div { display: flex; gap: .7rem; min-height: 100%; padding: .8rem .45rem; }
+      .chapter-list time { flex: 0 0 3.4rem; color: var(--green); font-variant-numeric: tabular-nums; }
+      @media (max-width: 850px) {
+        .number-strip { grid-template-columns: 1fr 1fr; }
+        .data-table { min-width: 700px; font-size: .8rem; }
+        .data-table th, .data-table td { padding: .65rem .48rem; }
+        .chapter-list { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 520px) { .number-strip { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <nav class="topbar">
+      <a class="brand" href="./">Loki Reading</a>
+      <div class="top-actions"><a class="action-link" href="https://www.youtube.com/watch?v=WSbH_VogKo4">Watch video</a></div>
+    </nav>
+    <main class="page">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="kicker">Golf club building · Swing weight</p>
+          <h1>Swing Weight Is Balance, Not Club Weight</h1>
+          <p class="subtitle">Tom Blair's $5,000 custom build is most useful as a lesson in measurement. He sets the playing length and grip, records every iron, finds the clubs that break the progression, then changes head mass in small steps until the whole set makes sense.</p>
+          <div class="meta"><span>22:21 video</span><span>Tom Blair · 2nd Shot Scratch</span><span>Published November 20, 2026</span><span>Summary run: December 5, 2026 · 11:01 ICT</span></div>
+        </div>
+        <figure class="hero-card">
+          <img src="images/2026-12-05-custom-club-build-swing-weight/balanced-set.jpg?v=20261205" alt="Tom Blair beside a complete iron set arranged on a swing-weight scale in his workshop" />
+          <figcaption>The expensive parts get the headline. The careful work is measuring every finished-length club and making the set progress intentionally.</figcaption>
+        </figure>
+      </header>
+
+      <div class="layout">
+        <article class="content">
+          <section id="summary">
+            <p class="eyebrow">Executive summary</p>
+            <h2>The target is a coherent set, not a magic letter and number</h2>
+            <p>Tom Blair assembles a blended set with Miura irons, Accra iSeries 105 steel shafts, BB&amp;F ferrules, and Golf Pride MCC Plus4 midsize grips. The video covers shaft preparation, dry fitting, swing-weight correction, gluing, gripping, and workshop practices. Its strongest section begins when he places every iron on the swing-weight scale.</p>
+            <p>Blair does not force the clubs to one identical reading. He first records the pattern. The early clubs rise from about C8.5 to C9 and C9.75, then one club falls back toward C8.5. That reversal is the problem. He finds the lightest and heaviest readings, decides how much correction is reasonable, and moves the outliers toward a smoother progression that continues into the pitching and specialty wedges.</p>
+            <p>Swing weight describes how a club balances on a standardized 14-inch-fulcrum scale. It does not tell you the club's total mass, and it does not directly measure how hard the club is to rotate during a real swing. D2 is simply one position on the scale. A lighter total-weight club can read D2, and a much heavier club can also read D2.</p>
+            <div class="number-strip">
+              <div><span>Scale reference</span><strong>14-inch fulcrum</strong></div>
+              <div><span>Common build estimate</span><strong>About 2 g at head = 1 point</strong></div>
+              <div><span>Length estimate</span><strong>+0.5 in = about +3 points</strong></div>
+              <div><span>Video range before correction</span><strong>About C8.5 to D2.5</strong></div>
+            </div>
+            <div class="callout warning"><p><strong>Evidence boundary.</strong> The gram-to-point conversions are workshop estimates, not universal constants. Club length changes the leverage of added mass. Grip mass, shaft balance point, ferrules, epoxy, and scale calibration also affect the reading. Dry fit, build to final specification, and measure again.</p></div>
+          </section>
+
+          <section id="definition">
+            <p class="eyebrow">Swing weight, plainly</p>
+            <h2>The scale measures a static turning effect around one fixed point</h2>
+            <p>Put a finished club on a swing-weight scale with the butt against its stop. The scale supports the club at a point 14 inches from the grip end. The head and most of the shaft extend beyond that point. The grip end sits on the other side. The instrument balances those opposing effects and reports a letter-number value such as C8, D0, or D2.</p>
+            <p>Physically, the reading comes from mass and distance acting together around the fulcrum. A gram near the head matters more than a gram near the balance point because it sits farther from the pivot. The same idea explains why adding length can raise swing weight quickly even when the head itself does not change.</p>
+            <figure class="visual"><img src="images/2026-12-05-custom-club-build-swing-weight/swingweight-baseline.jpg?v=20261205" alt="A full iron set standing beside the long purple swing-weight scale while Tom Blair records baseline readings" loading="lazy" /><figcaption><a href="https://www.youtube.com/watch?v=WSbH_VogKo4&t=91s">01:31</a> · Blair starts with a baseline for every club. The intended grip and final playing length belong in the measurement because both change the balance.</figcaption></figure>
+            <p>The letters are broad bands. Each letter contains ten points, numbered 0 through 9. C9 is followed by D0, then D1 and D2. Half and quarter points can appear on a precise scale, so a builder may record C8.5 or C9.75. Moving from C8.5 to D0 is 1.5 points. It is a small change in measured balance, not a claim that the club gained 1.5 grams.</p>
+          </section>
+
+          <section id="comparison">
+            <p class="eyebrow">Three different measurements</p>
+            <h2>Total weight, swing weight, and MOI answer different questions</h2>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Measurement</th><th>What it describes</th><th>Typical unit</th><th>What it misses</th></tr></thead>
+                <tbody>
+                  <tr><td>Total weight</td><td>All component mass added together</td><td>Grams</td><td>Where that mass sits along the club</td></tr>
+                  <tr><td>Swing weight</td><td>Static first moment around a 14-inch fulcrum</td><td>Letter and point, such as D2</td><td>True rotational resistance through a golfer's swing</td></tr>
+                  <tr><td>Whole-club MOI</td><td>Resistance to angular acceleration around a chosen axis</td><td>Commonly kg·cm² in clubmaking</td><td>It still does not predict delivery, strike, or preference by itself</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Two clubs can share D2 and feel quite different. One might use a light counterbalanced shaft and a heavy head. The other might have a heavier shaft with more mass toward the tip. Their total weights and whole-club moments of inertia can differ even though the swing-weight scale lands on the same mark.</p>
+            <p>GolfWorks describes swing weight as a static property and MOI as a dynamic property. A swing-weight-matched set is therefore an approximation of a set that requires the same rotational effort. When an MOI-matched iron set uses graduated lengths, its swing-weight readings often rise from long irons toward short irons. That is one reason an ascending swing-weight pattern can be deliberate rather than a manufacturing error.</p>
+          </section>
+
+          <section id="controls">
+            <p class="eyebrow">What moves the reading</p>
+            <h2>Head mass is the easiest adjustment, but it is only one lever</h2>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Change</th><th>Likely direction</th><th>Useful shop estimate</th><th>Why it needs remeasurement</th></tr></thead>
+                <tbody>
+                  <tr><td>Add mass at the head</td><td>Higher swing weight</td><td>About 2 g per point for a typical iron</td><td>The grams per point vary with playing length</td></tr>
+                  <tr><td>Increase playing length</td><td>Higher swing weight</td><td>About 3 points per 0.5 inch</td><td>The head now acts through a longer lever</td></tr>
+                  <tr><td>Use a heavier grip</td><td>Lower scale reading</td><td>About 4 to 5 g per point in many builds</td><td>The extra mass counterbalances the head without making the head lighter</td></tr>
+                  <tr><td>Change shaft</td><td>Either direction</td><td>No reliable weight-only rule</td><td>Shaft balance point matters as much as nominal shaft mass</td></tr>
+                  <tr><td>Add ferrule, epoxy, tape, or adapter mass</td><td>Usually higher if near the head</td><td>Measure the actual assembly</td><td>Small parts accumulate and sit at different distances from the fulcrum</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The grip example is easy to misread. A heavier grip lowers the swing-weight number because it adds counterbalancing mass behind the fulcrum. It does not reduce total weight, and it may not make the club easier to accelerate. This is why fitting by D2 alone can hide the physical change that created D2.</p>
+          </section>
+
+          <section id="video-build">
+            <p class="eyebrow">The build in the video</p>
+            <h2>Measure the whole set before deciding what to change</h2>
+            <ol class="decision-list">
+              <li><strong>Set the final playing lengths.</strong> Blair cuts the shafts and checks the build lengths first. A later length change would move the swing-weight readings again.</li>
+              <li><strong>Use the intended grip condition.</strong> Each reading includes the grip that belongs on that club, or an accurate simulation of its installed mass and position.</li>
+              <li><strong>Dry assemble every club.</strong> The head, shaft, ferrule, grip, and temporary weights need to represent the finished club before epoxy makes the decision permanent.</li>
+              <li><strong>Record the entire progression.</strong> One reading says little. The sequence shows whether the set rises smoothly, stays constant, or contains an outlier.</li>
+              <li><strong>Choose reasonable correction limits.</strong> Blair avoids using a large 10-gram tip weight simply to chase a number. He works between the lightest and heaviest clubs and accepts small, buildable changes.</li>
+              <li><strong>Add or remove head-side mass.</strong> Tip weights raise the reading. Reducing a heavy head can require drilling or grinding, which is irreversible and belongs in an experienced shop.</li>
+              <li><strong>Include the wedges.</strong> The pitching wedge, 50-degree wedge, and 60-degree wedge are checked as one progression rather than three isolated clubs.</li>
+              <li><strong>Remeasure after assembly.</strong> Epoxy and final installation can move a reading. The completed club, not the spreadsheet, is the result.</li>
+            </ol>
+            <figure class="visual"><img src="images/2026-12-05-custom-club-build-swing-weight/set-progression.jpg?v=20261205" alt="Tom Blair gesturing beside the full ordered iron set while explaining the swing-weight progression" loading="lazy" /><figcaption><a href="https://www.youtube.com/watch?v=WSbH_VogKo4&t=190s">03:10</a> · Nominally identical parts still have production tolerances. Measuring every club exposes the accumulated differences.</figcaption></figure>
+          </section>
+
+          <section id="worked-example">
+            <p class="eyebrow">Worked example from the bench</p>
+            <h2>C8.5 to D0 is a 1.5-point move, not a new club</h2>
+            <p>Before correction, Blair identifies a low reading around C8.5 and a pitching wedge around D2.5. He does not drag every club toward either extreme. For the light club, he wants roughly 1.5 more points. Using the familiar iron estimate, he adds about 3 grams near the head to bring it close to D0.</p>
+            <figure class="visual"><img src="images/2026-12-05-custom-club-build-swing-weight/head-weight-calculation.jpg?v=20261205" alt="Tom Blair working at the swing-weight bench while a playful calculation overlay appears on screen" loading="lazy" /><figcaption><a href="https://www.youtube.com/watch?v=WSbH_VogKo4&t=410s">06:50</a> · The shop calculation uses about 2 grams of head mass per swing-weight point. It is a practical estimate for this build, followed by another scale reading.</figcaption></figure>
+            <p>At the other end, the pitching-wedge head is spoken as 294.4 grams. Blair aims to remove roughly 2 grams and bring it toward 292.4 grams, which pulls the finished club down around D1. The 50-degree wedge needs about half a point, so he adds roughly 1 gram. He then checks the 50- and 60-degree wedges together and moves the wedge section toward about D1.5.</p>
+            <p>These figures are useful because they show the size of the changes. Three grams is less than the mass of a teaspoon of water, yet its position near the iron head gives it leverage on the 14-inch scale. The same three grams under the grip would produce a different reading.</p>
+            <figure class="visual"><img src="images/2026-12-05-custom-club-build-swing-weight/remeasure-club.jpg?v=20261205" alt="Tom Blair placing a club back on the swing-weight scale after adjusting its head-side mass" loading="lazy" /><figcaption><a href="https://www.youtube.com/watch?v=WSbH_VogKo4&t=620s">10:20</a> · Every gram estimate ends with another measurement. The scale decides whether the change reached the intended point.</figcaption></figure>
+          </section>
+
+          <section id="progression">
+            <p class="eyebrow">Constant or ascending</p>
+            <h2>A smooth pattern can use more than one philosophy</h2>
+            <p>A conventional set may hold every iron near one swing weight. An MOI-oriented build often lets the swing-weight number rise as the clubs get shorter. Wedges used for partial shots may be treated separately. None of those patterns is automatically correct for every golfer.</p>
+            <p>Blair's practical rule is that the set should not move backward unexpectedly. If readings climb C8.5, C9, and C9.75, then drop to C8.5, that club becomes a candidate for inspection. The useful question is whether the change was intended and whether the golfer likes the resulting effort and timing.</p>
+            <figure class="visual"><img src="images/2026-12-05-custom-club-build-swing-weight/reverse-progression.jpg?v=20261205" alt="Tom Blair standing beside the scale while explaining an iron that reverses the set's swing-weight direction" loading="lazy" /><figcaption><a href="https://www.youtube.com/watch?v=WSbH_VogKo4&t=258s">04:18</a> · The problem is not that C8.5 is inherently too light. The problem is that this reading breaks the pattern the builder is trying to create.</figcaption></figure>
+            <div class="callout"><p><strong>Fit the reference before matching the set.</strong> A perfectly consistent progression around a value the golfer dislikes is still a poor fit. Start with a club that produces reliable contact and tempo, then decide whether constant swing weight, ascending swing weight, or measured MOI is the better matching method.</p></div>
+          </section>
+
+          <section id="tip-weights">
+            <p class="eyebrow">Lead tape and tip weights</p>
+            <h2>Both add head-side mass, but location and reversibility differ</h2>
+            <p>Lead tape is visible, easy to test, and easy to remove. A tip weight hides inside the shaft tip during assembly. Both raise swing weight when they add mass near the clubhead. A removable tape test can help confirm a preferred feel before a permanent build.</p>
+            <p>Blair is cautious about large internal weights. He says a 3- or 4-gram tip weight is a small correction, while a 10-gram weight moves enough mass toward the hosel that he would rather reconsider the build. The size of any center-of-gravity change depends on the head and the exact weight location, so this should be treated as his clubmaking judgment rather than a universal cutoff.</p>
+            <figure class="visual"><img src="images/2026-12-05-custom-club-build-swing-weight/tip-weight-selection.jpg?v=20261205" alt="Tom Blair selecting small tip weights at the workbench for swing-weight correction" loading="lazy" /><figcaption><a href="https://www.youtube.com/watch?v=WSbH_VogKo4&t=530s">08:50</a> · Small internal weights let the builder correct an outlier without covering the finished head in tape. Large corrections deserve a second look at the whole specification.</figcaption></figure>
+            <p>Removing head mass is harder. Tour departments may drill or grind a head to hit a requested build specification, but the work is irreversible and can damage the head or alter its properties. A home builder should not copy that step without the right fixtures, measurements, and experience.</p>
+          </section>
+
+          <section id="feel">
+            <p class="eyebrow">What the number can and cannot predict</p>
+            <h2>Swing weight can organize a build; it cannot choose the golfer's best feel</h2>
+            <ul>
+              <li><strong>It can reveal inconsistency.</strong> An unexpected jump often points to a head, shaft, grip, length, or assembly difference worth checking.</li>
+              <li><strong>It can make changes repeatable.</strong> A builder can record a preferred club, reproduce its balance, and track deliberate progression.</li>
+              <li><strong>It cannot replace total weight.</strong> A club can keep D2 while becoming much heavier through counterweighting.</li>
+              <li><strong>It cannot replace shaft fitting.</strong> Bend profile, torque, mass, and balance point affect delivery and feel beyond the scale reading.</li>
+              <li><strong>It cannot guarantee center contact.</strong> Length, lie, grip, head design, and the golfer's movement still determine what happens at impact.</li>
+              <li><strong>It cannot establish one ideal value.</strong> D2 is common, not inherently superior. Tempo, strength, release pattern, and preference change the useful range.</li>
+            </ul>
+            <p>Blair later argues that golfers adapt to their equipment over time. That is plausible, but this video does not test the claim. The measured lesson is narrower and stronger: changing component mass and balance changes the club, and a careful builder can document that change instead of guessing.</p>
+          </section>
+
+          <section id="assembly">
+            <p class="eyebrow">After the numbers</p>
+            <h2>The rest of the build protects the specification</h2>
+            <p>Once the dry-fit readings are settled, Blair prepares the hosels and shaft tips, sets ferrules, mixes the bonding material, aligns the shafts, and installs the grips. The video also shows his pneumatic vise and heated curing setup. These steps matter because a head that is not fully seated, excess epoxy, a grip that is not installed to the expected depth, or a length error can move the final result.</p>
+            <figure class="visual"><img src="images/2026-12-05-custom-club-build-swing-weight/ferrule-and-components.jpg?v=20261205" alt="Close view of a custom iron head, shaft, and decorative ferrule before final assembly" loading="lazy" /><figcaption><a href="https://www.youtube.com/watch?v=WSbH_VogKo4&t=830s">13:50</a> · The final club combines a Miura head, Accra iSeries 105 steel shaft, decorative ferrule, and midsize grip. Every component contributes mass and position.</figcaption></figure>
+            <figure class="visual"><img src="images/2026-12-05-custom-club-build-swing-weight/epoxy-assembly.jpg?v=20261205" alt="Tom Blair cleaning a newly assembled iron after bonding the shaft and head" loading="lazy" /><figcaption><a href="https://www.youtube.com/watch?v=WSbH_VogKo4&t=930s">15:30</a> · Bonding and cleanup come after the dry-fit decisions. The completed clubs should be measured once more after curing.</figcaption></figure>
+          </section>
+
+          <section id="checklist">
+            <p class="eyebrow">A useful fitting checklist</p>
+            <h2>Ask for the build sheet, not only the target letter</h2>
+            <ol class="decision-list">
+              <li><strong>Record finished length and total weight for every club.</strong> Those values explain changes that a swing-weight number can hide.</li>
+              <li><strong>Record the actual grip model and measured grip mass.</strong> Nominally identical grips have tolerances.</li>
+              <li><strong>Record shaft model, trim, and orientation.</strong> Shaft balance point can move the reading even when nominal mass is similar.</li>
+              <li><strong>Measure swing weight after final assembly.</strong> Dry fitting is a forecast; the cured club is the result.</li>
+              <li><strong>Map the set as a sequence.</strong> Look for unexplained jumps rather than judging each value in isolation.</li>
+              <li><strong>Hit the reference club before copying it.</strong> Contact, start line, trajectory, and fatigue matter more than a familiar D-number.</li>
+              <li><strong>Test wedges by how they are used.</strong> A full-swing gap wedge and a partial-shot lob wedge may need different matching priorities.</li>
+            </ol>
+          </section>
+
+          <section id="take">
+            <p class="eyebrow">My take</p>
+            <h2>The precision matters more than the price tag</h2>
+            <p>The title sells a $5,000 set. The transferable lesson costs much less: assemble to the intended specification, measure every club, make small changes, and preserve the reason for each change. A modest used set with known lengths, lofts, lies, total weights, and swing weights can be more useful than premium components assembled by assumption.</p>
+            <p>Blair's progression is not a universal prescription. His method is the valuable part. He reads the set as a system, limits permanent corrections, checks the wedges, and verifies the scale after every adjustment. That is what turns swing weight from a badge such as D2 into a practical quality-control tool.</p>
+          </section>
+
+          <section id="map">
+            <p class="eyebrow">Video map</p>
+            <h2>Where each part of the build appears</h2>
+            <ul class="chapter-list">
+              <li><div><time>00:00</time><span>Shaft preparation and playing length</span></div></li>
+              <li><div><time>01:29</time><span>Swing-weight philosophy and baseline</span></div></li>
+              <li><div><time>03:25</time><span>Why every club needs measurement</span></div></li>
+              <li><div><time>04:18</time><span>The reverse-progression outlier</span></div></li>
+              <li><div><time>04:42</time><span>Finding the lightest and heaviest clubs</span></div></li>
+              <li><div><time>05:16</time><span>Lead tape, tip weights, and correction limits</span></div></li>
+              <li><div><time>06:28</time><span>C8.5 to D0 with about 3 grams</span></div></li>
+              <li><div><time>07:27</time><span>Checking pitching and specialty wedges</span></div></li>
+              <li><div><time>08:53</time><span>Removing about 2 grams from the pitching-wedge head</span></div></li>
+              <li><div><time>10:24</time><span>Adding about 1 gram to the 50-degree wedge</span></div></li>
+              <li><div><time>11:28</time><span>Set ready for final assembly</span></div></li>
+              <li><div><time>12:59</time><span>Grip installation and orientation</span></div></li>
+              <li><div><time>13:47</time><span>Head, shaft, ferrule, and grip specification</span></div></li>
+              <li><div><time>15:31</time><span>Bonding and heated curing process</span></div></li>
+              <li><div><time>16:16</time><span>Removing head mass in tour builds</span></div></li>
+              <li><div><time>18:21</time><span>Limits of robot and tour-player comparisons</span></div></li>
+              <li><div><time>20:39</time><span>How golfers adapt to equipment</span></div></li>
+              <li><div><time>22:05</time><span>Final component recap</span></div></li>
+            </ul>
+          </section>
+
+          <section id="sources">
+            <p class="eyebrow">Sources and method</p>
+            <h2>What this article is based on</h2>
+            <ol>
+              <li><a href="https://www.youtube.com/watch?v=WSbH_VogKo4">Tom Blair, "Building the Ultimate $5,000 Custom Golf Clubs"</a>. Primary video, transcript, spoken measurements, build sequence, and visual source.</li>
+              <li><a href="https://www.golfworks.com/the-golfworks-golf-club-swingweight-scale/p/swrm/">The GolfWorks, Swingweight Scale</a>. Primary equipment documentation for the industry-standard 14-inch fulcrum and direct C8/D2 readings.</li>
+              <li><a href="https://www.golfworks.com/faq-frequent-technical-questions/">The GolfWorks, technical FAQ</a>. Clubmaking guidance for grip, shaft, and head-mass effects, including the approximate 2 grams per swing-weight point rule.</li>
+              <li><a href="https://www.hirekogolf.com/pub/media/2019SFAchapter5.pdf">Hireko Golf, Shaft Fitting Addendum</a>. Clubmaking examples for length and head-mass changes, including the approximate three-point change per half inch.</li>
+              <li><a href="https://www.golfworks.com/content/PDFs/Tool_Instructions/GM1103.pdf">The GolfWorks, MOI Pro manual</a>. Technical distinction between static swing-weight matching and whole-club moment-of-inertia matching.</li>
+            </ol>
+            <p class="source-note">Method: all 643 transcript rows across the 22:21 video were reviewed. Measurements in the worked example are the builder's spoken shop readings and are reported with the same approximate precision. Nine direct 1600x900 frames were selected from the 1080p source after contact-sheet review. Technical conversions are labeled as estimates, and manufacturer or builder opinions are separated from measured facts. The raw video was retained only during frame review and removed after publication.</p>
+          </section>
+        </article>
+
+        <aside class="toc" aria-label="On this page">
+          <p>On this page</p>
+          <nav><a href="#summary">Executive summary</a><a href="#definition">What swing weight is</a><a href="#comparison">Weight vs MOI</a><a href="#controls">What changes it</a><a href="#video-build">Build sequence</a><a href="#worked-example">Worked example</a><a href="#progression">Set progression</a><a href="#tip-weights">Tip weights</a><a href="#feel">What it predicts</a><a href="#assembly">Final assembly</a><a href="#checklist">Fitting checklist</a><a href="#take">My take</a><a href="#map">Video map</a><a href="#sources">Sources</a></nav>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>
